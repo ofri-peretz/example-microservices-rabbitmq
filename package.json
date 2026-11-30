@@ -19,10 +19,6 @@
     "start:debug": "nest start --debug --watch",
     "start:prod": "node dist/apps/orders/main",
     "lint": "oxlint --type-aware apps/ libs/",
-    "test": "vitest run",
-    "test:watch": "vitest",
-    "test:cov": "vitest run --coverage",
-    "test:debug": "vitest --inspect-brk --no-file-parallelism",
     "test:e2e": "vitest run --config ./vitest.config.e2e.ts",
     "db:generate": "drizzle-kit generate --config apps/orders/drizzle.config.ts && drizzle-kit generate --config apps/fulfillment/drizzle.config.ts",
     "db:migrate": "drizzle-kit migrate --config apps/orders/drizzle.config.ts && drizzle-kit migrate --config apps/fulfillment/drizzle.config.ts"
@@ -54,7 +50,6 @@
     "@rspack/core": "^2.1.10",
     "@types/node": "^24.0.0",
     "@types/pg": "^8.23.1",
-    "@vitest/coverage-v8": "^5.0.0",
     "drizzle-kit": "^1.0.0-rc.6",
     "fork-ts-checker-webpack-plugin": "^9.1.0",
     "oxlint": "^1.58.0",
